@@ -1,0 +1,19 @@
+pos last name first       id numb   start end/#gms  rd1 rd2 rd3 rd4 tot 
+  1 He, Joshua             CHRDJ72H   657   780/133  W10 W3  W2  W5  4.0
+  2 Louwers, Brady         BLMIF27J   800   752/  4  W13 W6  L1  W8  3.0
+  3 Gu, Ximu               ENDCJ05X   491   529/128  W7  L1  W9  W4  3.0
+  4 Chen, Maxwell          JINEJ70A   166   299/ 12  W9  W11 D8  L3  2.5
+  5 Chang, Liliana         JINCJ12S   497   516/ 55  W14 D8  W12 L1  2.5
+  6 Reeves, Othel          SNEFF78K   519   517/ 43  W15 L2  D7  W11 2.5
+  7 Nguyen, Jordan         SNEDF31T   140   252/  9  L3  W10 D6  D12 2.0
+  8 Rastogi, Ishan         GRRFG32Z   603   560/ 22  W16 D5  D4  L2  2.0
+  9 Cox, William           SNECF50U   304   286/  8  L4  W17 L3  W15 2.0
+ 10 Chang, Florence        BLWEG67K   223   241/ 24  L1  L7  W18 W14 2.0
+ 11 Hsieh, Cheryl          ICKHJ82X   553   482/ 41  W17 L4  W14 L6  2.0
+ 12 Shukla, Stavya         BLWCG27W   339   325/ 55  D18 W13 L5  D7  2.0
+ 13 Wu, Oliver             JINDG61D   269   306/  6  L2  L12 W15 W16 2.0
+ 14 Hovik, Kyan            SNEFK43J   191   173/ 17  L5  W16 L11 L10 1.0
+ 15 Yu, Luken              SOMCF72X   100   100/  8  L6  W18 L13 L9  1.0
+ 16 Khandelwal, Aadi       SNEDG87G   222   178/ 32  L8  L14 W17 L13 1.0
+ 17 Nguyen, Winter         JINCF52M   197   135/  9  L11 L9  L16 W18 1.0
+ 18 Hovik, Milo            SNEDK41K   100   100/ 13  D12 L15 L10 L17 0.5

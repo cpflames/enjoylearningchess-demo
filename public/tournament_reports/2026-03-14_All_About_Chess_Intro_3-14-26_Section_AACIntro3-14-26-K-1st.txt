@@ -1,0 +1,13 @@
+pos last name first       id numb   start end/#gms  rd1 rd2 rd3 rd4 tot 
+  1 Rajan, Aadhi           CDIAG32V   505   582/ 46  W10 W6  W5  W2  4.0
+  2 Nguyen, Edison         JINAF52A   337   424/  9  W9  W3  W7  L1  3.0
+  3 Chen, Jayden           JINAF51Z   314   383/  9  W4  L2  W10 W5  3.0
+  4 Paidipathi, Anaika     SHSBG01U   220   247/ 44  L3  W9  W8  D6  2.5
+  5 Wang, Jing             MIUBF27G   100   332/  4  W11 W7  L1  L3  2.0
+  6 Mangla, Ahaan          SSSAF58U   100   152/ 12  W12 L1  D9  D4  2.0
+  7 Misra, Atharv          BLWBF46D   376   318/  8  W8  L5  L2  W11 2.0
+  8 Tu, Liam               CKIBF27F   100   184/  4  L7  W11 L4  W10 2.0
+  9 Wu, Ayrton             JINBF27B   100   126/  4  L2  L4  D6  W12 1.5
+ 10 Weugar, Liana          CEIBG42H   100   100/  8  L1  W12 L3  L8  1.0
+ 11 Vasudev, Krish         CEIBG18Y   100   100/ 12  L5  L8  D12 L7  0.5
+ 12 Zhao, Lucas            CNHAF27A   100   100/  4  L6  L10 D11 L9  0.5

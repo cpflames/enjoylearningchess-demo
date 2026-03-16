@@ -1,0 +1,15 @@
+pos last name first       id numb   start end/#gms  rd1 rd2 rd3 rd4 tot 
+  1 Van Cleemput, Enzo     RKWDG22B   747   761/ 44  W11 W7  W4  D3  3.5
+  2 Yen, Lucas             ETSCH56P   419   548/ 36  W14 D3  W6  W9  3.5
+  3 Chahlia, Dax           REEFH62P   616   645/ 23  W13 D2  W7  D1  3.0
+  4 Raghavan, Govind       BLWDF36C   300   540/  4  W8  W6  L1  D5  2.5
+  5 Tian, Isabella         ENDBG44E   217   327/ 40  L6  W12 W8  D4  2.5
+  6 Tong, Bayes            CCDDG20L   447   430/ 43  W5  L4  L2  W10 2.0
+  7 Ismail, Kai            TLIBG21Y   458   452/ 48  W10 L1  L3  W13 2.0
+  8 Li, Jasper             CCDCH66Z   267   282/ 22  L4  W9  L5  W12 2.0
+  9 Govindaraju, Aiden     BCABH25M   325   309/ 39  W12 L8  W13 L2  2.0
+ 10 El Fassy Fihry, Summer LLFEG27K   100   123/ 16  L7  D11 W14 L6  1.5
+ 11 Woo, David             RKWCF40J   225   168/  7  L1  D10 L12 W14 1.5
+ 12 Fan, Leo               CCDCF27L   200   100/  4  L9  L5  W11 L8  1.0
+ 13 Tian, Elizabeth        ENDBG44J   219   196/ 40  L3  W14 L9  L7  1.0
+ 14 Nidadavolu, Vihaan     ENSEG64V   100   100/  9  L2  L13 L10 L11 0.0
